@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arigmar.github.io/Abandoned-but-not-Forgotten/"><b>Live Demo</b></a> ·
+  <a href="https://abandoned-but-not-forgotten.fngl-dev.me/"><b>Live Demo</b></a> ·
   <a href="#demo-video">Demo Video</a> ·
   <a href="#how-to-install">How to Install</a> ·
   <a href="#credits">Credits</a>
